@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/services.css">
   <script src="js/theme.js"></script>
 </head>
 <body data-page="services">
@@ -18,10 +19,198 @@
   <div id="site-nav"></div>
 
   <main class="container">
+
     <header class="page-header" data-animate>
       <h1>Services</h1>
-      <p>Professional services in architectural, interior and structural drafting, 3D visualization, estimation and site supervision.</p>
+      <p>Whether you're a homeowner planning a build, a developer launching a project, a business fitting out a space, or another engineer who needs precise drafting support — these services are designed to give you clear, accurate documentation from first sketch to final delivery.</p>
     </header>
+
+    <!-- Sticky category chips -->
+    <nav class="chip-bar" aria-label="Service categories">
+      <div class="chip-bar-inner">
+        <button class="service-chip active" type="button" data-target="architectural-design" aria-current="true">Architectural Design</button>
+        <button class="service-chip" type="button" data-target="interior-design">Interior Design</button>
+        <button class="service-chip" type="button" data-target="structural-drawing">Structural Drawing</button>
+        <button class="service-chip" type="button" data-target="3d-visualization">3D Visualization</button>
+        <button class="service-chip" type="button" data-target="estimation">Estimation &amp; Construction</button>
+        <button class="service-chip" type="button" data-target="survey-consultancy">Survey &amp; Consultancy</button>
+      </div>
+    </nav>
+
+    <!-- 1. Architectural Design -->
+    <section class="service-section" id="architectural-design">
+      <div class="service-grid">
+        <div class="service-media">
+          <img src="assets/images/service-architecture.jpg" width="1000" height="673" alt="Modern architectural building facade" loading="lazy">
+        </div>
+        <div class="service-body" data-reveal>
+          <h2>Architectural Design</h2>
+          <p>Detailed architectural documentation for homes, offices and commercial buildings — from first floor plan to construction-ready drawings.</p>
+          <ul class="service-tags">
+            <li>2D floor plans</li>
+            <li>Residential planning</li>
+            <li>Commercial planning</li>
+            <li>Apartment planning</li>
+            <li>Space planning</li>
+            <li>Elevations</li>
+            <li>Sections</li>
+            <li>Working drawings</li>
+          </ul>
+          <a class="btn btn-primary service-cta" href="contact.html?service=architectural-design">Request this service</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interior Design -->
+    <section class="service-section" id="interior-design">
+      <div class="service-grid">
+        <div class="service-media">
+          <img src="assets/images/service-interior.jpg" width="1000" height="667" alt="Interior design of a modern living space" loading="lazy">
+        </div>
+        <div class="service-body" data-reveal>
+          <h2>Interior Design</h2>
+          <p>Interior layouts and documentation for residential and commercial spaces — designed for both function and aesthetics.</p>
+          <ul class="service-tags">
+            <li>Residential interiors</li>
+            <li>Living room</li>
+            <li>Bedroom</li>
+            <li>Kitchen</li>
+            <li>Office interiors</li>
+            <li>Commercial interiors</li>
+            <li>Furniture layout</li>
+            <li>False ceiling</li>
+            <li>Lighting</li>
+          </ul>
+          <a class="btn btn-primary service-cta" href="contact.html?service=interior-design">Request this service</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Structural Drawing -->
+    <section class="service-section" id="structural-drawing">
+      <div class="service-grid">
+        <div class="service-media">
+          <img src="assets/images/service-structural.jpg" width="1000" height="667" alt="Construction site with structural framework" loading="lazy">
+        </div>
+        <div class="service-body" data-reveal>
+          <h2>Structural Drawing</h2>
+          <p>Structural documentation and drafting support for RCC and conventional construction — precise, code-aware and buildable.</p>
+          <ul class="service-tags">
+            <li>Structural drawing and analysis</li>
+            <li>RCC design</li>
+            <li>Foundation</li>
+            <li>Column and beam layout</li>
+            <li>Slab design</li>
+            <li>Reinforcement detailing</li>
+            <li>AutoCAD drafting</li>
+            <li>PDF to DWG</li>
+            <li>Drawing modification</li>
+            <li>CAD documentation</li>
+          </ul>
+          <a class="btn btn-primary service-cta" href="contact.html?service=structural-drawing">Request this service</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 3D Visualization -->
+    <section class="service-section" id="3d-visualization">
+      <div class="service-grid">
+        <div class="service-media">
+          <img src="assets/images/service-visualization.jpg" width="1000" height="760" alt="3D architectural visualization render" loading="lazy">
+        </div>
+        <div class="service-body" data-reveal>
+          <h2>3D Visualization</h2>
+          <p>Photorealistic exterior and interior renders that help you see, present and approve your design before construction begins.</p>
+          <ul class="service-tags">
+            <li>Exterior rendering</li>
+            <li>Interior rendering</li>
+            <li>Residential visualization</li>
+            <li>Commercial visualization</li>
+            <li>Architectural visualization</li>
+            <li>Realistic rendering</li>
+          </ul>
+          <a class="btn btn-primary service-cta" href="contact.html?service=3d-visualization">Request this service</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Estimation and Construction -->
+    <section class="service-section" id="estimation">
+      <div class="service-grid">
+        <div class="service-media">
+          <img src="assets/images/service-estimation.jpg" width="1000" height="662" alt="Construction site planning and estimation work" loading="lazy">
+        </div>
+        <div class="service-body" data-reveal>
+          <h2>Estimation &amp; Construction</h2>
+          <p>Quantity take-offs, cost estimation and site support — the numbers and oversight that keep projects on budget and on track.</p>
+          <ul class="service-tags">
+            <li>Quantity estimation</li>
+            <li>Cost estimation</li>
+            <li>BOQ preparation</li>
+            <li>Material calculation</li>
+            <li>Construction planning</li>
+            <li>Site supervision</li>
+            <li>Quality control</li>
+          </ul>
+          <a class="btn btn-primary service-cta" href="contact.html?service=estimation">Request this service</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Survey and Consultancy -->
+    <section class="service-section" id="survey-consultancy">
+      <div class="service-grid">
+        <div class="service-media">
+          <img src="assets/images/service-survey.jpg" width="1000" height="563" alt="Open land suitable for surveying" loading="lazy">
+        </div>
+        <div class="service-body" data-reveal>
+          <h2>Survey &amp; Consultancy</h2>
+          <p>Land and topographic surveys plus practical consultancy — the groundwork that makes every drawing accurate.</p>
+          <ul class="service-tags">
+            <li>Digital land survey</li>
+            <li>Topographic survey</li>
+            <li>Soil test coordination</li>
+            <li>Building approval drawing support</li>
+            <li>Technical consultancy</li>
+          </ul>
+          <a class="btn btn-primary service-cta" href="contact.html?service=survey-consultancy">Request this service</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How I work -->
+    <section class="section" aria-label="How I work">
+      <h2 class="section-title" data-reveal>How I Work</h2>
+      <p class="section-sub" data-reveal>A clear, step-by-step process from first conversation to final handover.</p>
+      <div class="steps">
+        <div class="step" data-reveal>
+          <span class="step-num">1</span>
+          <h3>Discuss</h3>
+          <p>We talk about your goals, site, budget range and what you want to achieve.</p>
+        </div>
+        <div class="step" data-reveal>
+          <span class="step-num">2</span>
+          <h3>Survey &amp; Requirements</h3>
+          <p>I gather measurements, documents and requirements needed for accurate work.</p>
+        </div>
+        <div class="step" data-reveal>
+          <span class="step-num">3</span>
+          <h3>Draft Design</h3>
+          <p>I prepare the drawings, layouts or renders based on our discussion.</p>
+        </div>
+        <div class="step" data-reveal>
+          <span class="step-num">4</span>
+          <h3>Revision</h3>
+          <p>You review the work and I refine it until it matches your expectations.</p>
+        </div>
+        <div class="step" data-reveal>
+          <span class="step-num">5</span>
+          <h3>Final Delivery</h3>
+          <p>You receive clean, organized final files ready for use or approval.</p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <div id="site-footer"></div>

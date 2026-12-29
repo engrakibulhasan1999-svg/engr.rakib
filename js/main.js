@@ -116,3 +116,49 @@
     }
   }
 })();
+
+/* Service category chips: smooth scroll + scroll-spy.
+   Runs independently of GSAP so it works even if GSAP fails. */
+(function () {
+  "use strict";
+
+  var chips = document.querySelectorAll(".service-chip");
+  if (!chips.length) return;
+
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var sections = [];
+
+  chips.forEach(function (chip) {
+    var target = document.getElementById(chip.getAttribute("data-target"));
+    if (target) sections.push(target);
+
+    chip.addEventListener("click", function () {
+      if (!target) return;
+      target.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+      setActive(chip);
+    });
+  });
+
+  function setActive(activeChip) {
+    chips.forEach(function (c) {
+      c.classList.toggle("active", c === activeChip);
+      c.setAttribute("aria-current", c === activeChip ? "true" : "false");
+    });
+  }
+
+  // Scroll-spy: highlight chip for the section most in view
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          var chip = document.querySelector('.service-chip[data-target="' + entry.target.id + '"]');
+          if (chip) setActive(chip);
+        }
+      });
+    }, {
+      rootMargin: "-140px 0px -55% 0px",
+      threshold: 0
+    });
+    sections.forEach(function (s) { observer.observe(s); });
+  }
+})();
