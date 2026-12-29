@@ -4,7 +4,7 @@
 
 .chip-bar {
   position: sticky;
-  top: 0;
+  top: var(--navbar-height);
   z-index: 90;
   background-color: var(--bg);
   border-bottom: 1px solid var(--border);
