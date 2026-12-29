@@ -48,6 +48,23 @@
     });
   });
 
+  // Timeline line draws on scroll (about page)
+  var timelineLine = document.querySelector(".timeline-line");
+  var timeline = document.querySelector(".timeline");
+  if (timelineLine && timeline) {
+    gsap.set(timelineLine, { scaleY: 0 });
+    gsap.to(timelineLine, {
+      scaleY: 1,
+      ease: "none",
+      scrollTrigger: {
+        trigger: timeline,
+        start: "top 70%",
+        end: "bottom 60%",
+        scrub: 0.4
+      }
+    });
+  }
+
   // Hero building elevation line drawing (home page only)
   var svg = document.getElementById("elevation-drawing");
   var visual = document.getElementById("hero-visual");

@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/about.css">
   <script src="js/theme.js"></script>
 </head>
 <body data-page="about">
@@ -18,10 +19,183 @@
   <div id="site-nav"></div>
 
   <main class="container">
-    <header class="page-header" data-animate>
-      <h1>About</h1>
-      <p>Learn more about my background, education and professional experience in civil engineering.</p>
-    </header>
+
+    <!-- 1. Intro -->
+    <section class="about-intro">
+      <div class="about-photo">
+        <img src="assets/images/profile.jpg" width="600" height="900" alt="Portrait photo of Engr. Rakibul Hasan" loading="lazy">
+      </div>
+      <div class="about-bio" data-animate>
+        <h1>About Me</h1>
+        <p class="role">Civil Engineer — Design, Drafting &amp; Estimation</p>
+        <p>I'm Engr. Rakibul Hasan, a civil engineering professional with 5+ years of experience turning structural concepts into precise, buildable documentation. My work spans architectural and interior drafting, structural drawings, 3D visualization, quantity estimation and on-site supervision. I currently pursue my BSc in Civil Engineering at Atish Dipankar University of Science and Technology, and I'm committed to continuous learning — recently completing AutoCAD training at Super Shine Skill Development. I believe good engineering starts with clear drawings and ends with solid execution.</p>
+        <a class="btn btn-primary" href="assets/resume/resume.pdf" download="Rakibul-Hasan-Resume.pdf">Download Resume</a>
+      </div>
+    </section>
+
+    <!-- 2. Education and training -->
+    <section class="timeline" aria-label="Education and training">
+      <h2 class="section-title" data-reveal>Education &amp; Training</h2>
+      <p class="section-sub" data-reveal>My academic background and professional training.</p>
+
+      <div class="timeline-line" aria-hidden="true"></div>
+
+      <div class="timeline-item" data-reveal>
+        <h3>BSc in Civil Engineering — Ongoing</h3>
+        <p class="org">Atish Dipankar University of Science and Technology</p>
+        <p>Currently pursuing my bachelor's degree in civil engineering, building on 5+ years of professional drafting and site experience.</p>
+      </div>
+
+      <div class="timeline-item" data-reveal>
+        <h3>AutoCAD Course</h3>
+        <p class="org">Super Shine Skill Development</p>
+        <p>Professional training in AutoCAD covering 2D drafting fundamentals and CAD documentation workflows.</p>
+      </div>
+    </section>
+
+    <!-- 3. Experience -->
+    <section class="experience">
+      <h2 class="section-title" data-reveal>Experience</h2>
+      <p class="section-sub" data-reveal>5+ years of professional experience across the full drafting-to-site workflow.</p>
+
+      <!-- TODO(owner): add real experience entries here — company/organization name,
+           role, and date range — e.g. repeat the block below for each position.
+           Do not publish entries that haven't been confirmed. -->
+
+      <div class="card" data-reveal>
+        <h3>5+ Years — Civil Engineering Practice</h3>
+        <p>Across my career I have worked on the kinds of projects below. Specific roles and employers will be listed here once confirmed.</p>
+        <ul>
+          <li>Architectural drafting: floor plans, elevations, sections and working drawings</li>
+          <li>Interior design documentation: space planning, furniture layouts and 3D visualization</li>
+          <li>Structural drafting: RCC design drawings, reinforcement detailing and analysis support</li>
+          <li>Estimation: quantity take-offs, BOQ preparation and material calculation</li>
+          <li>Site work: supervision, quality control and construction coordination</li>
+          <li>Surveys and consultancy: land surveys, topographic surveys and approval drawing support</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Skills -->
+    <section class="skills" aria-label="Skills">
+      <h2 class="section-title" data-reveal>Skills</h2>
+      <p class="section-sub" data-reveal>My capabilities across architecture, interiors, structures, drafting, estimation and software.</p>
+
+      <details class="skill-group" data-reveal open>
+        <summary>Architectural</summary>
+        <div class="skill-body">
+          <ul>
+            <li>2D floor plans</li>
+            <li>Residential planning</li>
+            <li>Commercial planning</li>
+            <li>Apartment plans</li>
+            <li>Space planning</li>
+            <li>Elevations</li>
+            <li>Sections</li>
+            <li>Working drawings</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="skill-group" data-reveal>
+        <summary>Interior</summary>
+        <div class="skill-body">
+          <ul>
+            <li>Residential interiors</li>
+            <li>Living room</li>
+            <li>Bedroom</li>
+            <li>Kitchen</li>
+            <li>Office interiors</li>
+            <li>Commercial interiors</li>
+            <li>Furniture layout</li>
+            <li>False ceiling</li>
+            <li>Lighting design</li>
+            <li>3D visualization</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="skill-group" data-reveal>
+        <summary>Structural</summary>
+        <div class="skill-body">
+          <ul>
+            <li>Structural drawing and analysis</li>
+            <li>RCC design</li>
+            <li>Foundation design</li>
+            <li>Column and beam layout</li>
+            <li>Slab design</li>
+            <li>Reinforcement detailing</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="skill-group" data-reveal>
+        <summary>Drafting</summary>
+        <div class="skill-body">
+          <ul>
+            <li>AutoCAD 2D drafting</li>
+            <li>Architectural drafting</li>
+            <li>Structural drafting</li>
+            <li>Technical drafting</li>
+            <li>PDF to DWG conversion</li>
+            <li>Drawing modification</li>
+            <li>CAD documentation</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="skill-group" data-reveal>
+        <summary>Estimation &amp; Construction</summary>
+        <div class="skill-body">
+          <ul>
+            <li>Quantity estimation</li>
+            <li>Cost estimation</li>
+            <li>BOQ preparation</li>
+            <li>Material calculation</li>
+            <li>Construction planning</li>
+            <li>Site supervision</li>
+            <li>Quality control</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="skill-group" data-reveal>
+        <summary>Survey &amp; Consultancy</summary>
+        <div class="skill-body">
+          <ul>
+            <li>Digital land survey</li>
+            <li>Topographic survey</li>
+            <li>Soil test coordination</li>
+            <li>Building approval drawing support</li>
+            <li>Technical consultancy</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="skill-group" data-reveal>
+        <summary>Software</summary>
+        <div class="skill-body">
+          <ul>
+            <li>AutoCAD</li>
+            <li>SketchUp</li>
+            <li>Lumion</li>
+            <li>3ds Max</li>
+            <li>V-Ray</li>
+            <li>Photoshop</li>
+            <li>ETABS</li>
+            <li>Excel</li>
+            <li>Word</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+
+    <!-- 5. Closing CTA -->
+    <section class="about-cta" data-reveal>
+      <p>Want to work together or learn more about my experience?</p>
+      <a class="btn btn-primary" href="contact.html">Contact Me</a>
+    </section>
+
   </main>
 
   <div id="site-footer"></div>
