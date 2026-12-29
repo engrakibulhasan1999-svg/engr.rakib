@@ -144,8 +144,7 @@
 .modal-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.55);
-  background: color-mix(in srgb, var(--text) 55%, transparent);
+  background: var(--scrim);
 }
 
 .modal-panel {

@@ -20,23 +20,23 @@
     });
   }
 
-  // Page heading / hero copy fades up
+  // Page heading / hero copy fades up (matches [data-reveal] timing)
   var heading = document.querySelector(".page-header, .hero-copy");
   if (heading) {
     gsap.from(heading, {
       y: 24,
       opacity: 0,
-      duration: 0.7,
+      duration: 0.6,
       delay: 0.15,
       ease: "power2.out"
     });
   }
 
-  // ScrollTrigger reveals
+  // ScrollTrigger reveals — single timing/easing used site-wide
   var reveals = gsap.utils.toArray("[data-reveal]");
   reveals.forEach(function (el) {
     gsap.from(el, {
-      y: 28,
+      y: 24,
       opacity: 0,
       duration: 0.6,
       ease: "power2.out",
