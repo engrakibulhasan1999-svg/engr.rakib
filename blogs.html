@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/blogs.css">
   <script src="js/theme.js"></script>
 </head>
 <body data-page="blogs">
@@ -18,16 +19,27 @@
   <div id="site-nav"></div>
 
   <main class="container">
+
     <header class="page-header" data-animate>
       <h1>Blogs</h1>
       <p>Articles and insights on civil engineering, drafting, visualization and construction practice.</p>
     </header>
+
+    <div class="blog-controls">
+      <input class="blog-search" id="blog-search" type="search" placeholder="Search articles..." aria-label="Search articles">
+      <div class="blog-cats" id="blog-categories" role="group" aria-label="Filter by category"></div>
+    </div>
+
+    <div class="posts-grid" id="posts-grid"></div>
+
   </main>
 
   <div id="site-footer"></div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/blogs-data.js"></script>
+  <script src="js/blogs.js"></script>
   <script src="js/layout.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
