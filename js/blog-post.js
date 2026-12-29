@@ -49,7 +49,7 @@
   root.innerHTML = backLink +
     '<article class="article">' +
       '<div class="article-hero">' +
-        '<img src="' + esc(post.image) + '" alt="' + esc(post.title) + '">' +
+        '<img src="' + esc(post.imageLarge || post.image) + '" alt="' + esc(post.title) + '">' +
       "</div>" +
       "<h1>" + esc(post.title) + "</h1>" +
       '<div class="article-meta">' +
