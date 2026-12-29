@@ -7,7 +7,7 @@ for article hero images). Original download URLs listed below.
 
 | File | Source URL | Used for |
 |------|-----------|----------|
-| hero.webp (1200w) | https://images.unsplash.com/photo-1503387762-592deb58ef4e | Home hero — architectural drafting / engineering |
+| hero.webp (800w) | https://images.unsplash.com/photo-1503387762-592deb58ef4e | Home hero — architectural drafting / engineering |
 | profile.webp (600w) | https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d | About page — placeholder portrait (replace with real photo) |
 | architecture.webp (640w) | https://images.unsplash.com/photo-1487958449943-2429e8be8625 | Projects — architectural design covers/gallery |
 | interior.webp (640w) | https://images.unsplash.com/photo-1524758631624-e2822e304c36 | Projects — interior design covers/gallery |
