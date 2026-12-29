@@ -4,7 +4,9 @@
 (function () {
   "use strict";
 
-  var projects = window.PROJECTS || [];
+  // `const PROJECTS` in projects-data.js is a lexical global (not a
+  // window property), so reference it directly with a typeof guard.
+  var projects = (typeof PROJECTS !== "undefined" && PROJECTS) || [];
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function esc(s) {
