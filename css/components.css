@@ -2,6 +2,14 @@
 
 /* ---------- Navbar ---------- */
 
+/* The injection wrapper must not create a box, otherwise the
+   sticky navbar is constrained to the wrapper's height (~72px)
+   and scrolls away with the page. */
+#site-nav,
+#site-footer {
+  display: contents;
+}
+
 .navbar {
   position: sticky;
   top: 0;
