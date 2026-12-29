@@ -15,12 +15,10 @@
   margin-bottom: 12px;
 }
 
-/* Typing animation — space is reserved so nothing jumps;
-   without JS the full name is simply shown */
+/* Typing animation — the name may wrap to two clean lines on
+   small screens; without JS the full name is simply shown */
 .name-type {
   display: inline-block;
-  min-width: 20ch;
-  white-space: nowrap;
 }
 
 .type-cursor {
