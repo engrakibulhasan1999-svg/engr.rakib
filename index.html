@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
-  <!-- Theme must be applied before first paint to avoid flash -->
+  <link rel="stylesheet" href="css/home.css">
   <script src="js/theme.js"></script>
 </head>
 <body data-page="home">
@@ -19,10 +19,172 @@
   <div id="site-nav"></div>
 
   <main class="container">
-    <header class="page-header" data-animate>
-      <h1>Engr. Rakibul Hasan</h1>
-      <p>Welcome to my portfolio. I am a civil engineering professional with 5+ years of experience in architectural, interior and structural drafting, 3D visualization, estimation and site work. Currently pursuing BSc in Civil Engineering at Atish Dipankar University of Science and Technology.</p>
-    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy" data-animate>
+        <h1 class="hero-title">Engr. Rakibul Hasan</h1>
+        <p class="hero-tagline">Civil Engineering | Design, Drafting &amp; Estimation</p>
+        <p class="hero-intro">With 5+ years of hands-on experience, I turn structural concepts into precise drawings — from architectural and interior drafting to 3D visualization, estimation and site work. Currently pursuing BSc in Civil Engineering at Atish Dipankar University of Science and Technology.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projects.html">View Projects</a>
+          <a class="btn btn-ghost" href="contact.html">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-visual" id="hero-visual">
+        <img src="assets/images/hero.jpg" width="1200" height="675" alt="Architectural drafting and engineering drawings" fetchpriority="high">
+        <svg class="elevation-drawing" id="elevation-drawing" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <!-- dimension line -->
+          <line class="elev-thin" x1="100" y1="60" x2="100" y2="300"/>
+          <line class="elev-thin" x1="94" y1="60" x2="106" y2="60"/>
+          <line class="elev-thin" x1="94" y1="300" x2="106" y2="300"/>
+          <!-- ground line -->
+          <line x1="40" y1="300" x2="360" y2="300"/>
+          <!-- building outline -->
+          <path d="M130 300 V60 H270 V300"/>
+          <!-- roof cap -->
+          <path d="M118 60 H282"/>
+          <!-- floor slabs -->
+          <line x1="130" y1="120" x2="270" y2="120"/>
+          <line x1="130" y1="180" x2="270" y2="180"/>
+          <line x1="130" y1="240" x2="185" y2="240"/>
+          <line x1="215" y1="240" x2="270" y2="240"/>
+          <!-- windows: floor 1 -->
+          <path d="M145 72 V108 H185 V72"/>
+          <path d="M215 72 V108 H255 V72"/>
+          <!-- windows: floor 2 -->
+          <path d="M145 132 V168 H185 V132"/>
+          <path d="M215 132 V168 H255 V132"/>
+          <!-- windows: floor 3 -->
+          <path d="M145 192 V228 H185 V192"/>
+          <path d="M215 192 V228 H255 V192"/>
+          <!-- door -->
+          <path d="M195 300 V258 H205 V300"/>
+          <!-- label -->
+          <text x="118" y="330" fill="var(--muted)" font-size="11" font-family="Inter, sans-serif" letter-spacing="2">ELEVATION</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Quick facts -->
+    <section class="facts" aria-label="Quick facts">
+      <div class="fact" data-reveal>
+        <strong>5+ years experience</strong>
+        <span>In architectural, interior and structural drafting, visualization, estimation and site work</span>
+      </div>
+      <div class="fact" data-reveal>
+        <strong>BSc in Civil Engineering (ongoing)</strong>
+        <span>Atish Dipankar University of Science and Technology</span>
+      </div>
+      <div class="fact" data-reveal>
+        <strong>AutoCAD training, Super Shine Skill Development</strong>
+        <span>Professional drafting and CAD skills</span>
+      </div>
+    </section>
+
+    <!-- Services preview -->
+    <section class="section" id="services-preview">
+      <h2 class="section-title" data-reveal>Services</h2>
+      <p class="section-sub" data-reveal>A range of civil engineering services — from concept drawings to on-site support.</p>
+      <div class="services-grid">
+        <a class="card service-card" href="services.html#architectural-design" data-reveal>
+          <h3>Architectural Design</h3>
+          <p>Architectural drafting and design documentation for residential and commercial projects.</p>
+          <span class="card-link">Learn more &rarr;</span>
+        </a>
+        <a class="card service-card" href="services.html#interior-design" data-reveal>
+          <h3>Interior Design</h3>
+          <p>Interior space planning, detailing and visualization for functional, aesthetic spaces.</p>
+          <span class="card-link">Learn more &rarr;</span>
+        </a>
+        <a class="card service-card" href="services.html#structural-drawing" data-reveal>
+          <h3>Structural Drawing</h3>
+          <p>Structural drafting, reinforcement detailing and construction-ready drawings.</p>
+          <span class="card-link">Learn more &rarr;</span>
+        </a>
+        <a class="card service-card" href="services.html#3d-visualization" data-reveal>
+          <h3>3D Visualization</h3>
+          <p>Photorealistic renders and walkthroughs that bring designs to life.</p>
+          <span class="card-link">Learn more &rarr;</span>
+        </a>
+        <a class="card service-card" href="services.html#estimation" data-reveal>
+          <h3>Estimation</h3>
+          <p>Quantity take-offs and cost estimation for accurate project budgeting.</p>
+          <span class="card-link">Learn more &rarr;</span>
+        </a>
+        <a class="card service-card" href="services.html#survey-consultancy" data-reveal>
+          <h3>Survey &amp; Consultancy</h3>
+          <p>Site surveys, technical consultancy and construction guidance.</p>
+          <span class="card-link">Learn more &rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Software -->
+    <section class="section" id="software">
+      <h2 class="section-title" data-reveal>Software</h2>
+      <p class="section-sub" data-reveal>Tools I use daily for design, drafting, visualization and documentation.</p>
+      <div class="software-list" data-reveal>
+        <span class="software-tag">AutoCAD</span>
+        <span class="software-tag">SketchUp</span>
+        <span class="software-tag">Lumion</span>
+        <span class="software-tag">3ds Max</span>
+        <span class="software-tag">V-Ray</span>
+        <span class="software-tag">Photoshop</span>
+        <span class="software-tag">ETABS</span>
+        <span class="software-tag">Excel</span>
+        <span class="software-tag">Word</span>
+      </div>
+    </section>
+
+    <!-- Featured work -->
+    <section class="section" id="featured-work">
+      <h2 class="section-title" data-reveal>Featured Work</h2>
+      <p class="section-sub" data-reveal>A glimpse of my design and drafting work. Full project details coming soon.</p>
+      <div class="featured-grid">
+        <article class="card work-card" data-reveal>
+          <div class="work-media">
+            <img src="assets/images/architecture.jpg" width="1200" height="800" alt="Modern architectural building facade" loading="lazy">
+            <span class="sample-badge">Sample image</span>
+          </div>
+          <div class="work-body">
+            <h3>Architectural Design</h3>
+            <p>Concept-to-drawing architectural work for residential and commercial buildings.</p>
+            <a class="card-link" href="projects.html">View project &rarr;</a>
+          </div>
+        </article>
+        <article class="card work-card" data-reveal>
+          <div class="work-media">
+            <img src="assets/images/interior.jpg" width="1200" height="800" alt="Interior design of a modern living space" loading="lazy">
+            <span class="sample-badge">Sample image</span>
+          </div>
+          <div class="work-body">
+            <h3>Interior Design</h3>
+            <p>Interior layouts, space planning and visualization for homes and offices.</p>
+            <a class="card-link" href="projects.html">View project &rarr;</a>
+          </div>
+        </article>
+        <article class="card work-card" data-reveal>
+          <div class="work-media">
+            <img src="assets/images/construction.jpg" width="1200" height="795" alt="Construction site with structural framework" loading="lazy">
+            <span class="sample-badge">Sample image</span>
+          </div>
+          <div class="work-body">
+            <h3>Structural &amp; Site Work</h3>
+            <p>Structural drafting, estimation and site supervision experience.</p>
+            <a class="card-link" href="projects.html">View project &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" data-reveal>
+      <h2>Have a project in mind?</h2>
+      <p>Let's discuss your architectural, structural or visualization needs.</p>
+      <a class="btn btn-primary" href="contact.html">Contact Me</a>
+    </section>
+
   </main>
 
   <div id="site-footer"></div>
