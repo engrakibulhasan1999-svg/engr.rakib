@@ -16,7 +16,8 @@
       y: -30,
       opacity: 0,
       duration: 0.6,
-      ease: "power2.out"
+      ease: "power2.out",
+      clearProps: "all"
     });
   }
 
@@ -161,4 +162,42 @@
     });
     sections.forEach(function (s) { observer.observe(s); });
   }
+})();
+
+/* Hero name typing effect — types once, cursor fades out.
+   Runs without GSAP; skipped entirely for reduced motion.
+   If JS never runs, the full name in the markup is shown as-is. */
+(function () {
+  "use strict";
+
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var nameEl = document.querySelector(".typed-name");
+  var cursor = document.querySelector(".type-cursor");
+  if (!nameEl || !cursor || reduced) return;
+
+  var fullName = nameEl.textContent;
+
+  // Screen readers get the full name exactly once
+  var sr = document.createElement("span");
+  sr.className = "sr-only";
+  sr.textContent = fullName;
+  nameEl.parentNode.insertBefore(sr, nameEl);
+  nameEl.setAttribute("aria-hidden", "true");
+
+  nameEl.textContent = "";
+  cursor.classList.add("typing");
+
+  var i = 0;
+  var timer = setInterval(function () {
+    i++;
+    nameEl.textContent = fullName.slice(0, i);
+    if (i >= fullName.length) {
+      clearInterval(timer);
+      // cursor fades out a few seconds after typing finishes
+      setTimeout(function () {
+        cursor.classList.remove("typing");
+        cursor.classList.add("done");
+      }, 3000);
+    }
+  }, 70);
 })();

@@ -9,6 +9,11 @@
   height: var(--navbar-height);
   background-color: var(--surface);
   border-bottom: 1px solid var(--border);
+  transition: box-shadow 0.25s ease;
+}
+
+.navbar.is-scrolled {
+  box-shadow: var(--shadow);
 }
 
 .navbar-inner {

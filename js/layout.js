@@ -88,8 +88,61 @@
   if (navSlot) navSlot.innerHTML = navHtml();
   if (footerSlot) footerSlot.innerHTML = footerHtml();
 
+  injectTopoBackground();
+  initNavbarScrollState();
   initMobileMenu();
   initThemeToggle();
+
+  /* Soft topographic contour lines — organic survey-map curves,
+     concentrated near the edges, behind all content. */
+  function injectTopoBackground() {
+    if (document.querySelector(".topo-bg")) return;
+    var svgNS = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(svgNS, "svg");
+    svg.setAttribute("class", "topo-bg");
+    svg.setAttribute("viewBox", "0 0 1440 900");
+    svg.setAttribute("preserveAspectRatio", "xMidYMid slice");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("focusable", "false");
+
+    var paths = [
+      // left edge cluster
+      "M-20,120 C80,100 140,160 220,140 S380,185 460,160",
+      "M-20,265 C90,245 160,305 250,285 S400,325 480,305",
+      "M-20,425 C100,405 170,465 260,445 S420,485 500,465",
+      "M-20,600 C110,580 180,645 270,625 S430,665 520,645",
+      // right edge cluster
+      "M1460,85 C1380,105 1330,62 1250,82 S1100,42 1020,62",
+      "M1460,245 C1370,265 1320,222 1240,242 S1080,212 1000,232",
+      "M1460,435 C1380,455 1330,412 1250,432 S1100,402 1020,422",
+      "M1460,645 C1370,665 1320,622 1240,642 S1080,612 1000,632",
+      // top corners
+      "M0,0 C120,32 240,10 360,42 S600,62 720,32",
+      "M1440,0 C1320,42 1200,20 1080,52 S840,72 720,42",
+      // bottom corners
+      "M0,900 C140,858 300,892 460,856 S760,828 900,860",
+      "M1440,900 C1300,852 1160,886 1020,848 S740,822 600,856"
+    ];
+
+    paths.forEach(function (d) {
+      var p = document.createElementNS(svgNS, "path");
+      p.setAttribute("d", d);
+      svg.appendChild(p);
+    });
+
+    document.body.insertBefore(svg, document.body.firstChild);
+  }
+
+  /* Solid surface + shadow once the page is scrolled */
+  function initNavbarScrollState() {
+    var navbar = document.querySelector(".navbar");
+    if (!navbar) return;
+    var onScroll = function () {
+      navbar.classList.toggle("is-scrolled", window.scrollY > 8);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
 
   function initMobileMenu() {
     var toggle = document.querySelector(".nav-toggle");
