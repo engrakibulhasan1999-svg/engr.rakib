@@ -1,0 +1,32 @@
+/* Design tokens — color system (CSS variables only) */
+
+:root {
+  /* Light theme (default) */
+  --bg: #F5F7FA;
+  --surface: #FFFFFF;
+  --text: #132033;
+  --muted: #4A5A70;
+  --accent: #1D5FA8;
+  --accent-text: #FFFFFF;
+  --border: #D5DEE8;
+  --grid-line: rgba(29, 95, 168, 0.06);
+
+  --radius: 8px;
+  --radius-sm: 6px;
+  --shadow: 0 1px 3px rgba(19, 32, 51, 0.08), 0 4px 14px rgba(19, 32, 51, 0.06);
+  --navbar-height: 72px;
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg: #0E1621;
+  --surface: #172333;
+  --text: #E8EEF5;
+  --muted: #A6B5C8;
+  --accent: #5AA9E6;
+  --accent-text: #0E1621;
+  --border: #2A3A4F;
+  --grid-line: rgba(90, 169, 230, 0.07);
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.3), 0 4px 14px rgba(0, 0, 0, 0.25);
+}
